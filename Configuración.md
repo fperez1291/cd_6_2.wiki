@@ -1,4 +1,8 @@
-# Instalación de Python
+# Informe Tarea 6.2 - MkDocs con Github Pages y GitHub Wiki
+
+La página actual contiene el informe de realización de la tarea sobre *Integración de MkDocs con GitHub Pages*.
+
+## Paso previo: Instalación de Python
 
 Para instalar Python debe seguir los pasos siguientes:
 
@@ -36,7 +40,7 @@ python --version
 
 Si todo está en orden, se mostrará la siguiente salida:
 
-```console
+```text
 > python --version
 Python 3.14.5
 ```
