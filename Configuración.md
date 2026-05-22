@@ -134,3 +134,41 @@ theme:
 <div align="center">
  <img src="img/config_mkdocs/config_mkdocs_yml.png" alt="Configuración del archivo mkdocs.yml"/>
 </div>
+
+## Paso 4 - Creación de la Estructura de Documentación
+
+Pasamos a crear la estructura de directorios y archivos mostrada en el enunciado.
+
+<div align="center">
+ <img src="img/estructura_doc/estructura.png" alt="Estructura de directorios y archivos resultante"/>
+</div>
+
+A continuación se edita el archivo `docs\index.md`:
+
+<div align="center">
+ <img src="img/estructura_doc/archivo_index.png" alt="Contenido del archivo index.md"/>
+</div>
+
+En este punto también se pide rellenar los archivos `despliegue.md` e `instalacion.md` con algún contenido. Puede comprobar que ambos tienen contenido, el cuál ha sido generado con el chatbot de IA generativa ChatGPT.
+
+## Paso 5 - Creación del repositorio en GitHub
+
+1. **Inicialización del repositorio en GitHub.** En este punto, debemos crear el repositorio remoto en GitHub para subir el contenido de esta documentación. En mi caso, como ya lo he hecho previamente, se muestra una prueba de ello.
+
+<div align="center">
+ <img src="img/repo_github/prueba_repo_github_vscode.png" alt="Prueba del repo creado en GitHub"/>
+</div>
+
+Puede acceder al repositorio remoto haciendo click sobre [este enlace](https://github.com/fperez1291/cd_6_2).
+
+2. **Archivo `.gitignore`.** Se crea un archivo `.gitignore` para que git ignore la carpeta `venv\` junto con su contenido (el entorno virtual).
+
+<div align="center">
+ <img src="img/repo_github/archivo_gitignore.png" alt=""/>
+</div>
+
+3. **Primer commit.** Como ya he mencionado, esta documentación ya está subida a GitHub. Sin embargo, se muestra el próximo commit:
+
+<div align="center">
+ <img src="img/repo_github/commit_gitignore.png" alt="Prueba - commit del archivo docs/.gitignore"/>
+</div>
