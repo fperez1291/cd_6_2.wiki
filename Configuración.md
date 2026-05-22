@@ -101,3 +101,36 @@ Para solucionarlo, simplemente editamos la carpeta que contiene los corchetes y 
 </div>
 
 Con esto ya tenemos el entorno creado, activo y preparado para crear el proyecto MkDocs.
+
+## Paso 2 - Creación del Proyecto MkDocs
+
+Para inicializar el proyecto MkDocs ejecutamos el siguiente comando:
+
+```console
+mkdocs new .
+```
+
+Tras su ejecución, la estructura del proyecto debería tener el siguiente aspecto:
+
+<div align="center">
+ <img src="img/config_mkdocs/incializacion_mkdocs.png" alt="Inicialización del proyecto MkDocs"/>
+</div>
+
+## Paso 3 - Configuración de MkDocs
+
+Para configurar el MkDocs, insertamos el fragmento siguiente en el archivo `mkdocs.yml`, configurando así el tema Material.
+
+```yml
+site_name: Mi Documentación
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - content.code.copy
+```
+
+<div align="center">
+ <img src="img/config_mkdocs/config_mkdocs_yml.png" alt="Configuración del archivo mkdocs.yml"/>
+</div>
