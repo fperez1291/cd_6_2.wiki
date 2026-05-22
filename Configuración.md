@@ -44,3 +44,60 @@ Si todo está en orden, se mostrará la siguiente salida:
 > python --version
 Python 3.14.5
 ```
+
+## Paso 1 - Configuración del Entorno
+
+1. Creamos el directorio `docs\` y nos posicionamos en él.
+
+<div align="center">
+ <img src="img/config_entorno/crear_dir_docs.png" alt="Creación del directorio docs/ por consola"/>
+</div>
+
+2. Creamos el entorno virtual de Python con el comando `python -m venv venv`.
+
+<div align="center">
+ <img src="img/config_entorno/crear_entorno_virtual_python.png" alt="Creación del entorno virtual de Python"/>
+</div>
+
+3. Activamos el entorno virtual mediante el comando `venv\Scripts\activate`. Al ejecutar el comando, se obtiene la siguiente respuesta:
+
+<div align="center">
+ <img src="img/config_entorno/activar_entorno_error_1.png" alt="Error al ejecutar venv\Scripts\activate"/>
+</div>
+
+Para solventarlo, se tiene en cuenta la siguiente información obtenida en una búsqueda de Brave (respuesta proporcionada por Leo, el agente de IA de Brave):
+
+> [!NOTE]
+> `venv\Scripts\activate` : la ejecución de scripts está deshabilitada en este sistema
+> 
+> Este error ocurre porque **PowerShell** tiene por defecto una directiva de ejecución restrictiva que impide cargar scripts no firmados, como `Activate.ps1`. La solución más segura y recomendada es cambiar la política de ejecución para el usuario actual permitiendo scripts locales no firmados, pero exigiendo firma para los descargados de internet.
+> 
+> Abre PowerShell (preferiblemente como administrador si el cambio no surte efecto en la sesión actual) y ejecuta el siguiente comando:
+> 
+> ```powershell
+> Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
+> ```
+> 
+> Al ejecutarlo, confirma el cambio escribiendo **S** o **A**. Una vez aplicado, puedes activar tu entorno virtual normalmente con `.\venv\Scripts\Activate.ps1`.
+> 
+> Si no deseas modificar la política global de PowerShell, una alternativa es cambiar el terminal predeterminado en tu editor (como VS Code) al **Símbolo del sistema (CMD)**, ya que utiliza el script `activate.bat`, el cual no está sujeto a estas restricciones de PowerShell.
+
+Procedemos a seguir los pasos dados por Leo AI y obtenemos el siguiente problema:
+
+<div align="center">
+ <img src="img/config_entorno/activar_entorno_error_2.png" alt=""/>
+</div>
+
+Para solucionarlo, simplemente editamos la carpeta que contiene los corchetes y ejecutamos de nuevo el comando `venv\Scripts\activate`:
+
+<div align="center">
+ <img src="img/config_entorno/entorno_activado.png" alt="Entorno activado"/>
+</div>
+
+4. Instalamos MkDocs y el tema Material.
+
+<div align="center">
+ <img src="img/config_entorno/instalacion_mkdocs_material.png" alt="Instalación de mkdocs y mkdocs-material"/>
+</div>
+
+Con esto ya tenemos el entorno creado, activo y preparado para crear el proyecto MkDocs.
