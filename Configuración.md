@@ -194,3 +194,29 @@ Una vez cambiados los `Workflow permissions`, debe pulsar el botón `Save`para g
 <div align="center">
  <img src="img/config_gh_actions/guardar_cambios.png" alt="Guardar cambios"/>
 </div>
+
+## Paso 8 - Configurando GitHub Pages
+
+En este paso tenemos que acceder a la configuración de nuestro repositorio (`Settings`), luego a la sección `Pages` y, en `Source`, seleccionamos `Deploy from a branch` y elegimos `gh-pages` como rama. 
+
+<div align="center">
+ <img src="img/config_gh_pages/config_gh_pages.png" alt="Configuración de GitHub Pages"/>
+</div>
+
+## Paso 9 - Desplegando la documentación
+
+Hacemos commit del trabajo realizado hasta ahora y comprobamos que la documentación se despliega correctamente. El ✔️ de la siguiente imagen indica que GitHub Actions ha sido capaz de realizar el deploy de MkDocs. 
+
+<div align="center">
+ <img src="img/despliegue/check-gh-actions.png" alt="Check de GitHub Actions"/>
+</div>
+
+En las siguientes imágenes puede verse como GitHub Pages ha podido desplegar la documentación en [este enlace](https://fperez1291.github.io/cd_6_2/).
+
+<div align="center">
+ <img src="img/despliegue/page-build.png" alt="Pestaña GitHub Actions"/>
+</div>
+
+<div align="center">
+ <img src="img/despliegue/webpage.png" alt="Página operativa"/>
+</div>
